@@ -1,0 +1,21 @@
+# Export GNS3 du projet (trop volumineux et contient les disques des equipements)
+export/
+*.gns3project
+
+# Images des equipements (licences Cisco / taille) - a se procurer separement
+images/
+*.image
+*.bin
+*.qcow2
+*.img
+*.iso
+*.vmdk
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
